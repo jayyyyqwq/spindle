@@ -1,0 +1,41 @@
+goos: windows
+goarch: amd64
+pkg: github.com/jayyyyqwq/spindle/bench
+cpu: AMD Ryzen 7 7730U with Radeon Graphics         
+BenchmarkAppend/sync=always/writers=1-16         	    3729	    938636 ns/op	   0.11 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-16         	    3714	    933739 ns/op	   0.11 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-16         	    3734	    936927 ns/op	   0.11 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-16         	    3830	    927778 ns/op	   0.11 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-16         	    3709	    932776 ns/op	   0.11 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-16         	   15570	    231720 ns/op	   0.43 MB/s	         4.022 appends/write	         0.2486 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-16         	   15584	    230946 ns/op	   0.43 MB/s	         4.029 appends/write	         0.2482 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-16         	   15556	    237500 ns/op	   0.42 MB/s	         4.018 appends/write	         0.2489 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-16         	   15357	    230475 ns/op	   0.43 MB/s	         4.021 appends/write	         0.2487 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-16         	   15579	    230566 ns/op	   0.43 MB/s	         4.028 appends/write	         0.2483 fsyncs/append
+BenchmarkAppend/sync=always/writers=64-16        	  124677	     30852 ns/op	   3.24 MB/s	        32.37 appends/write	         0.03090 fsyncs/append
+BenchmarkAppend/sync=always/writers=64-16        	  120720	     29120 ns/op	   3.43 MB/s	        32.41 appends/write	         0.03086 fsyncs/append
+BenchmarkAppend/sync=always/writers=64-16        	  123848	     29084 ns/op	   3.44 MB/s	        32.44 appends/write	         0.03083 fsyncs/append
+BenchmarkAppend/sync=always/writers=64-16        	  113991	     29201 ns/op	   3.42 MB/s	        32.51 appends/write	         0.03076 fsyncs/append
+BenchmarkAppend/sync=always/writers=64-16        	  120554	     29525 ns/op	   3.39 MB/s	        32.45 appends/write	         0.03082 fsyncs/append
+BenchmarkAppend/sync=never/writers=1-16          	  491562	      7574 ns/op	  13.20 MB/s	         1.000 appends/write	         0 fsyncs/append
+BenchmarkAppend/sync=never/writers=1-16          	  481208	      7964 ns/op	  12.56 MB/s	         1.000 appends/write	         0 fsyncs/append
+BenchmarkAppend/sync=never/writers=1-16          	  471333	      7937 ns/op	  12.60 MB/s	         1.000 appends/write	         0 fsyncs/append
+BenchmarkAppend/sync=never/writers=1-16          	  434256	      8131 ns/op	  12.30 MB/s	         1.000 appends/write	         0 fsyncs/append
+BenchmarkAppend/sync=never/writers=1-16          	  469147	      7806 ns/op	  12.81 MB/s	         1.000 appends/write	         0 fsyncs/append
+BenchmarkAppend/sync=never/writers=64-16         	 3997876	      1009 ns/op	  99.11 MB/s	        29.67 appends/write	         0.0000018 fsyncs/append
+BenchmarkAppend/sync=never/writers=64-16         	 4079629	      1038 ns/op	  96.37 MB/s	        29.86 appends/write	         0.0000017 fsyncs/append
+BenchmarkAppend/sync=never/writers=64-16         	 4055749	      1163 ns/op	  86.02 MB/s	        29.50 appends/write	         0.0000017 fsyncs/append
+BenchmarkAppend/sync=never/writers=64-16         	 3791754	      1036 ns/op	  96.50 MB/s	        29.68 appends/write	         0.0000018 fsyncs/append
+BenchmarkAppend/sync=never/writers=64-16         	 3603291	      1092 ns/op	  91.61 MB/s	        28.81 appends/write	         0.0000017 fsyncs/append
+BenchmarkAppendBatch-16                          	  370856	     10406 ns/op	   9.61 MB/s	         0.01000 fsyncs/record
+BenchmarkAppendBatch-16                          	  372631	      9761 ns/op	  10.25 MB/s	         0.01000 fsyncs/record
+BenchmarkAppendBatch-16                          	  352594	     10499 ns/op	   9.52 MB/s	         0.01000 fsyncs/record
+BenchmarkAppendBatch-16                          	  361064	      9757 ns/op	  10.25 MB/s	         0.01000 fsyncs/record
+BenchmarkAppendBatch-16                          	  379695	      9850 ns/op	  10.15 MB/s	         0.01000 fsyncs/record
+BenchmarkReadSequential-16                       	 8007006	       468.1 ns/op	 213.65 MB/s
+BenchmarkReadSequential-16                       	 7107512	       493.7 ns/op	 202.55 MB/s
+BenchmarkReadSequential-16                       	 6813806	       464.2 ns/op	 215.40 MB/s
+BenchmarkReadSequential-16                       	 7788128	       494.8 ns/op	 202.11 MB/s
+BenchmarkReadSequential-16                       	 8052604	       506.9 ns/op	 197.28 MB/s
+PASS
+ok  	github.com/jayyyyqwq/spindle/bench	157.289s

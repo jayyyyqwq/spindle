@@ -1,0 +1,17 @@
+# docker compose up -d --build --wait
+services:
+  spindle:
+    build: .
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - "${SPINDLE_DATA_MOUNT:-spindle-data}:/data"
+    command: ["serve", "-dir", "/data", "-addr", ":9090", "-sync", "always"]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:9090/healthz"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  spindle-data:

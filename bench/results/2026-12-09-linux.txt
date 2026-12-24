@@ -1,0 +1,44 @@
+goos: linux
+goarch: amd64
+pkg: github.com/jayyyyqwq/spindle/bench
+cpu: AMD Ryzen 7 7730U with Radeon Graphics         
+BenchmarkAppend/sync=always/writers=1-2         	      98	   2271501 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-2         	      97	   2266518 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-2         	     100	   2226746 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-2         	      97	   2310597 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-2         	     100	   2311138 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-2         	     100	   2347617 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-2         	      99	   2581542 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=1-2         	     100	   2252898 ns/op	   0.04 MB/s	         1.000 appends/write	         1.000 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     416	    556649 ns/op	   0.18 MB/s	         4.000 appends/write	         0.2500 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     412	    568334 ns/op	   0.18 MB/s	         4.039 appends/write	         0.2476 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     370	    773042 ns/op	   0.13 MB/s	         4.022 appends/write	         0.2486 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     344	    644466 ns/op	   0.16 MB/s	         4.000 appends/write	         0.2500 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     367	    575902 ns/op	   0.17 MB/s	         3.989 appends/write	         0.2507 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     399	    641471 ns/op	   0.16 MB/s	         3.990 appends/write	         0.2506 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     384	    561345 ns/op	   0.18 MB/s	         4.000 appends/write	         0.2500 fsyncs/append
+BenchmarkAppend/sync=always/writers=8-2         	     417	    548406 ns/op	   0.18 MB/s	         4.049 appends/write	         0.2470 fsyncs/append
+PASS
+ok  	github.com/jayyyyqwq/spindle/bench	4.713s
+goos: linux
+goarch: amd64
+pkg: github.com/jayyyyqwq/spindle/bench
+cpu: AMD Ryzen 7 7730U with Radeon Graphics         
+BenchmarkAppendBatch-2      	    9079	     23449 ns/op	   4.26 MB/s	         0.01002 fsyncs/record
+BenchmarkAppendBatch-2      	    9162	     24983 ns/op	   4.00 MB/s	         0.01004 fsyncs/record
+BenchmarkAppendBatch-2      	   10000	     27122 ns/op	   3.69 MB/s	         0.01000 fsyncs/record
+BenchmarkAppendBatch-2      	   10104	     24216 ns/op	   4.13 MB/s	         0.01010 fsyncs/record
+BenchmarkAppendBatch-2      	    8965	     32782 ns/op	   3.05 MB/s	         0.01004 fsyncs/record
+BenchmarkAppendBatch-2      	   10028	     24872 ns/op	   4.02 MB/s	         0.01007 fsyncs/record
+BenchmarkAppendBatch-2      	   10274	     27613 ns/op	   3.62 MB/s	         0.01003 fsyncs/record
+BenchmarkAppendBatch-2      	    9444	     27272 ns/op	   3.67 MB/s	         0.01006 fsyncs/record
+BenchmarkReadSequential-2   	 1616569	       155.3 ns/op	 643.74 MB/s
+BenchmarkReadSequential-2   	 1531503	       154.5 ns/op	 647.45 MB/s
+BenchmarkReadSequential-2   	 1526085	       150.2 ns/op	 665.68 MB/s
+BenchmarkReadSequential-2   	 1569514	       153.4 ns/op	 651.98 MB/s
+BenchmarkReadSequential-2   	 1577916	       151.3 ns/op	 660.79 MB/s
+BenchmarkReadSequential-2   	 1542049	       154.1 ns/op	 648.99 MB/s
+BenchmarkReadSequential-2   	 1556766	       148.5 ns/op	 673.38 MB/s
+BenchmarkReadSequential-2   	 1543100	       150.9 ns/op	 662.50 MB/s
+PASS
+ok  	github.com/jayyyyqwq/spindle/bench	8.999s

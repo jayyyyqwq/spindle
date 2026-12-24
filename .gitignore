@@ -1,0 +1,9 @@
+# Local data directory and build output
+/data/
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+*.fail
+.env

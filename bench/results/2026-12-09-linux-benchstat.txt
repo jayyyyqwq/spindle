@@ -1,0 +1,35 @@
+goos: linux
+goarch: amd64
+pkg: github.com/jayyyyqwq/spindle/bench
+cpu: AMD Ryzen 7 7730U with Radeon Graphics         
+                               │ ./bench/results/2026-12-09-linux.txt │
+                               │                sec/op                │
+Append/sync=always/writers=1-2                           2.291m ±  3%
+Append/sync=always/writers=8-2                           572.1µ ± 13%
+AppendBatch-2                                            26.05µ ± 10%
+ReadSequential-2                                         152.3n ±  3%
+geomean                                                  47.76µ
+
+                               │ ./bench/results/2026-12-09-linux.txt │
+                               │                 B/s                  │
+Append/sync=always/writers=1-2                          39.06Ki ±  0%
+Append/sync=always/writers=8-2                          170.9Ki ± 26%
+AppendBatch-2                                           3.667Mi ± 21%
+ReadSequential-2                                        626.0Mi ±  2%
+geomean                                                 1.955Mi
+
+                               │ ./bench/results/2026-12-09-linux.txt │
+                               │            appends/write             │
+Append/sync=always/writers=1-2                             1.000 ± 0%
+Append/sync=always/writers=8-2                             4.000 ± 1%
+geomean                                                    2.000
+
+                               │ ./bench/results/2026-12-09-linux.txt │
+                               │            fsyncs/append             │
+Append/sync=always/writers=1-2                             1.000 ± 0%
+Append/sync=always/writers=8-2                            250.0m ± 1%
+geomean                                                   500.0m
+
+              │ ./bench/results/2026-12-09-linux.txt │
+              │            fsyncs/record             │
+AppendBatch-2                            10.04m ± 0%

@@ -1,0 +1,9 @@
+.git
+.github
+data
+bin
+docs
+bench
+*.exe
+*.test
+README.md
